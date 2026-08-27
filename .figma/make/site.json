@@ -1,0 +1,10 @@
+{
+  "description": "Enables users to browse local restaurants, place orders, and get food delivered quickly and conveniently to their doorstep.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
